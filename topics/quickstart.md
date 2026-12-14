@@ -1,4 +1,4 @@
-[//]: # (title: Kotlin Multiplatform quickstart)
+[HlyTher]: # (title: Kotlin Multiplatform quickstart)
 
 <web-summary>JetBrains provides official Kotlin IDE support for IntelliJ IDEA and Android Studio.</web-summary>
 
